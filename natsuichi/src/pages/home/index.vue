@@ -1,6 +1,18 @@
 <script setup lang="ts">
 const newsList = [
   {
+    date: new Date('2026-08-23'),
+    content: 'COMITIA157に出展しました',
+    link: 'https://x.com/DDDD__akagi/status/2091360503012745432?s=20',
+    blank: true
+  },
+  {
+    date: new Date('2026-08-16'),
+    content: 'C108に出展しました',
+    link: 'https://x.com/DDDD__akagi/status/2088791463912198194?s=20',
+    blank: true
+  },
+  {
     date: new Date('2026-06-07'),
     content: 'COMITIA156で同人誌「僕の彼女」を頒布しました',
     link: 'https://x.com/DDDD__akagi/status/2063218348444528891?s=20',
@@ -14,7 +26,7 @@ const newsList = [
   },
   {
     date: new Date('2025-12-31'),
-    content: 'C107に出店しました！',
+    content: 'C107に出展しました！',
     link: 'https://x.com/DDDD__akagi/status/2006172302619120057',
     blank: true
   },
